@@ -1289,7 +1289,6 @@ port and password.
 - iHunt V7 cat litter box
 - iLonda L88 fish feeder
 - Imipaw DUW21 WBR3D cat feeder
-- Instachew Purechew Snack pet treat camera
 - iPettie W5 and FW54 pet feeders
 - Kalado KPF01 pet feeder
 - Kanchou pet fountain
